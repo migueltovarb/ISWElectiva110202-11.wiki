@@ -1,8 +1,9 @@
 | ID    |EC001| Versión ||
-| EC001 |          |
+
 | Fuente         | Estímulo                     | Artefacto | Ambiente            |
 | Usuario final  | El usuario realiza una solicitud | Sistema   | En operación normal |
 | Respuesta                                             | Medida de respuesta             |
+
 | El sistema procesa la solicitud y devuelve una respuesta | Tiempo de respuesta ≤ 2 segundos |
 
 ---
