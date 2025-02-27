@@ -1,9 +1,6 @@
-| ID    | Versión | Fuente        | Estímulo                      | Artefacto | Ambiente            | Respuesta                                       | Medida de respuesta             |
-|-------|----------|---------------|--------------------------------|-----------|---------------------|-------------------------------------------------|--------------------------------|
-| EC001 |          | Usuario final | El usuario realiza una solicitud | Sistema   | En operación normal | El sistema procesa la solicitud y devuelve una respuesta | Tiempo de respuesta ≤ 2 segundos |
-
 | ID    | Versión | Fuente                      | Estímulo                              | Artefacto | Ambiente            | Respuesta                                                | Medida de respuesta                                          |
 |-------|----------|-----------------------------|--------------------------------------|-----------|---------------------|----------------------------------------------------------|-------------------------------------------------------------|
+| EC001 |          | Usuario final               | El usuario realiza una solicitud      | Sistema   | En operación normal | El sistema procesa la solicitud y devuelve una respuesta  | Tiempo de respuesta ≤ 2 segundos                             |
 | EC002 |          | Aumento en el número de usuarios | Se conectan 100 usuarios simultáneamente | Sistema   | En operación normal | El sistema mantiene un rendimiento estable sin degradación | El tiempo de respuesta se mantiene ≤ 2 seg y sin caídas      |
 | EC003 |          | Usuario final               | Realiza una acción que requiere notificación | Sistema   | En operación normal | El sistema envía el correo electrónico o notificación      | Tiempo de envío ≤ 10 segundos                                 |
 | EC004 |          | Usuario no autorizado       | Usuario no autorizado                 | Sistema   | En operación normal | El sistema deniega el acceso con un mensaje de error apropiado | Ningún acceso no autorizado permitido                         |
@@ -13,4 +10,3 @@
 | EC008 |          | Usuario / Empresa          | Descarga un informe en formato PDF    | Sistema   | En operación normal | El sistema genera y descarga correctamente el informe en PDF | Compatibilidad con herramientas de generación                 |
 | EC009 |          | Usuario / Empresa          | Realiza una acción sensible (inicio de sesión, envío de datos) | Sistema   | En operación normal | La comunicación se realiza de manera segura a través de HTTPS | Certificado HTTPS válido y sin advertencias de seguridad      |
 | EC010 |          | Usuario                     | Solicita el envío de notificaciones a su correo Gmail | Sistema   | En operación normal | El sistema envía correctamente las notificaciones al correo | Compatibilidad con servicios de correo como Gmail             |
-
