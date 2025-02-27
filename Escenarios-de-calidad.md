@@ -1,7 +1,6 @@
 | ID    || Versión ||
 |-------|-|----------|-|
 | EC001 |          |
-|-------|-|---------|
 | Fuente         | Estímulo                     | Artefacto | Ambiente            |
 |----------------|-------------------------------|-----------|---------------------|
 | Usuario final  | El usuario realiza una solicitud | Sistema   | En operación normal |
