@@ -9,7 +9,7 @@
 | [HU007](https://github.com/migueltovarb/ISWElectiva110202-11/issues/7) | Consulta de reclamo |
 | [HU008](https://github.com/migueltovarb/ISWElectiva110202-11/issues/8) | Agregar comentario adicional a un reclamo |
 | [HU009](https://github.com/migueltovarb/ISWElectiva110202-11/issues/9) | Calificar respuesta de empresa |
-| [HU010](https://github.com/migueltovarb/ISWElectiva110202-11/issues/10) | Exportar informe de reclamos echos |
+| [HU010](https://github.com/migueltovarb/ISWElectiva110202-11/issues/10) | Exportar informe de reclamos realizados |
 | [HU011](https://github.com/migueltovarb/ISWElectiva110202-11/issues/11) | Busqueda y filtrado de reclamos de usuario |
 | [HU012](https://github.com/migueltovarb/ISWElectiva110202-11/issues/12) | Notificación de actualización de estado de reclamo |
 | [HU013](https://github.com/migueltovarb/ISWElectiva110202-11/issues/13) | Registro de empresa a la plataforma |
