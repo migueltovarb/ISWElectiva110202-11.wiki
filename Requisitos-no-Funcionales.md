@@ -12,4 +12,4 @@
 | **Mantenibilidad** | El código fuente debe estar documentado y seguir buenas prácticas de desarrollo para facilitar su mantenimiento y actualización. |
 |                   | La plataforma debe permitir la implementación de actualizaciones sin interrupciones significativas en el servicio. |
 | **Compatibilidad** | La plataforma debe ser compatible con servicios de correo electrónico como Gmail, Chrome para el envío de notificaciones y confirmaciones. |
-|                   | El sistema debe integrarse con herramientas de generación de informes en formato PDF. |
+|                   | El sistema tiene una tasa de éxito del 99% en el envío de notificaciones al correo Gmail. |
