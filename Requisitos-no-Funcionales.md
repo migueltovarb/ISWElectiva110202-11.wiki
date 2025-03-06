@@ -1,7 +1,7 @@
 | **Categoría**      | **Requisito** |
 |--------------------|--------------|
 | **Rendimiento**   | El sistema debe responder a las solicitudes de los usuarios en un tiempo máximo de 2 segundos en condiciones normales de uso. |
-|                   | El envío de correos electrónicos de confirmación y notificaciones debe realizarse en un tiempo máximo de 10 segundos después de la acción del usuario. |
+|                   | El envío de correos electrónicos de confirmación y notificaciones debe realizarse en un tiempo máximo de 1 minuto después de la acción del usuario. |
 | **Escalabilidad**  | El sistema debe permitir la adición de nuevas funcionalidades sin afectar el rendimiento de las existentes. |
 |                   | La plataforma debe soportar hasta 1,000 usuarios concurrentes sin degradación del rendimiento. |
 | **Seguridad**     | La plataforma debe implementar HTTPS para garantizar la seguridad de las comunicaciones entre el cliente y el servidor. |
