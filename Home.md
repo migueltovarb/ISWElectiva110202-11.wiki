@@ -1,4 +1,4 @@
-# 📌 Aplicación de Registro y Gestión de Reclamos
+# 📌 REPORTIFY
 
 ## 📖 Descripción General  
 La **Aplicación de Registro y Gestión de Reclamos** es una plataforma digital diseñada para optimizar la comunicación entre los clientes y las empresas en la gestión de solicitudes, quejas y reclamos. Mediante una interfaz intuitiva y eficiente, la aplicación permite a los usuarios registrar sus reclamos, realizar un seguimiento detallado del estado de su solicitud y recibir notificaciones en tiempo real.  
