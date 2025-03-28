@@ -20,7 +20,7 @@
 **Diagrama de vista de Despliegue**
 
 
-![image](https://github.com/user-attachments/assets/ea01bcd3-848f-44ec-9bb0-011aba23c37d)
+![Despliegue2 0](https://github.com/user-attachments/assets/14f18fd6-572b-4080-8519-51d8cffff71a)
 
 
 **Diagrama de vista de Desarrollo**
