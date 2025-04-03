@@ -13,7 +13,7 @@
 **Diagrama de vista Funcional**
 
 
-![image](https://github.com/user-attachments/assets/4f677e00-fdac-4156-84be-ce090d1e9eca)
+![image](https://github.com/user-attachments/assets/1c963a0e-fa61-4d95-9321-ea94d88122e9)
 
 
 
