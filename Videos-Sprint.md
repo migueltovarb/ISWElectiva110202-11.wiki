@@ -6,3 +6,7 @@
 
 ## # **Sprint #2**
 
+[Video Semana 1](https://youtu.be/KImSwO01WBY)
+/
+[Video Semana 2 ](https://youtu.be/QZ94A2OWa3U)
+
