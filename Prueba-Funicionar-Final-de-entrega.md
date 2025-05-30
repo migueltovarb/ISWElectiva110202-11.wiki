@@ -1,0 +1,3 @@
+En este video mostraremos el entregable de nuestro proyecto correspondiente al Spring 4, en el cual ya se encuentran completadas todas las historias de usuario planificadas hasta este punto.
+
+[Video Funcional ](https://campusuccedu-my.sharepoint.com/:v:/g/personal/jeronimo_unigarro_campusucc_edu_co/EcIgbN2uF_pDlCB0Z3zZFKoBFKcE7eq-anOUMpXWS2ELMg?e=ckanac&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)
